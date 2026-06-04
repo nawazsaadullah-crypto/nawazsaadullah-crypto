@@ -5,7 +5,7 @@ Email Me 👉 ✉️ nawazsaadullah@gmail.com Project or Anything Else. 😊😊
 
 - 🔭 **I’m currently working on:** personal Expence Tracker Project
 - 🌱 **I’m currently learning:** Advance Python||SQL||Data Analysis
-- 🤔 **I’m looking for help with:** Your project here
+- 🤔 **I’m looking for help with:** Advance Python Projects 
 - 💬 **Ask me about:, Tech Support or Projects
 - 📫 **How to reach me:** nawazsaadullah@gmail.com
 - 😄 **Pronouns:** Saadullah
